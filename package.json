@@ -1,0 +1,23 @@
+{
+  "name": "twilio-test",
+  "version": "1.0.0",
+  "description": "Twilio communications test app",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node webhook-server.js",
+    "sms": "node send-sms.js",
+    "call": "node make-call.js",
+    "whatsapp": "node send-whatsapp.js",
+    "webhook": "node webhook-server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "node-fetch": "^2.7.0",
+    "twilio": "^5.0.0"
+  }
+}
